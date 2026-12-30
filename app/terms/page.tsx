@@ -4,8 +4,8 @@ import { CompanyPage, ContactDetails, Section } from "@/components/CompanyPage";
 import { COMPANY } from "@/lib/company";
 
 export const metadata: Metadata = {
-  title: "Terms & Conditions | Fourthwatch Technologies LLC",
-  description: "Terms for Fourthwatch Technologies LLC services, including our text messaging program.",
+  title: "Terms & Conditions | Fourth Watch Technologies LLC",
+  description: "Terms for Fourth Watch Technologies LLC services, including our text messaging program.",
   alternates: { canonical: `${process.env.NEXT_PUBLIC_BASE_URL ?? ""}/terms` },
 };
 
@@ -21,7 +21,7 @@ export default function TermsPage() {
     >
       <Section title="Text messaging terms" id="sms">
         <ul>
-          <li><strong>Program name:</strong> Fourthwatch Technologies Job Scheduling Texts.</li>
+          <li><strong>Program name:</strong> Fourth Watch Technologies Job Scheduling Texts.</li>
           <li><strong>What you get:</strong> texts about appointment times, confirmations, arrival updates, schedule changes, and replies to your questions about a job. We do not send marketing texts.</li>
           <li><strong>How to opt in:</strong> text one of our business numbers first, or say yes when we ask on a call. Texting is optional and is not required to get service.</li>
           <li><strong>Frequency:</strong> message frequency varies by job.</li>

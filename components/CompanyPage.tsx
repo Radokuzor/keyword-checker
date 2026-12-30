@@ -8,7 +8,7 @@ export function CompanyPage({ title, intro, children }: { title: string; intro: 
     <div className="flex min-h-screen flex-col">
       <header className="flex items-center justify-between gap-4 border-b border-[var(--color-border)] px-6 py-4">
         <Link href="/call-center" className="text-[14px] font-semibold tracking-tight text-[var(--color-fg)]">
-          Fourthwatch Technologies
+          Fourth Watch Technologies
         </Link>
         <a
           href={`tel:${COMPANY.phoneHref}`}

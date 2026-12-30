@@ -3,8 +3,8 @@ import { CompanyPage, ContactDetails, Section } from "@/components/CompanyPage";
 import { COMPANY } from "@/lib/company";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | Fourthwatch Technologies LLC",
-  description: "How Fourthwatch Technologies LLC collects, uses, and protects your information, including text messaging information.",
+  title: "Privacy Policy | Fourth Watch Technologies LLC",
+  description: "How Fourth Watch Technologies LLC collects, uses, and protects your information, including text messaging information.",
   alternates: { canonical: `${process.env.NEXT_PUBLIC_BASE_URL ?? ""}/privacy` },
 };
 

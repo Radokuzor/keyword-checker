@@ -4,12 +4,12 @@ import { CompanyPage, ContactDetails, Section } from "@/components/CompanyPage";
 import { COMPANY } from "@/lib/company";
 
 export const metadata: Metadata = {
-  title: "Home Services Call Center | Fourthwatch Technologies LLC",
+  title: "Home Services Call Center | Fourth Watch Technologies LLC",
   description:
-    "Fourthwatch Technologies LLC runs an inbound call center for home services. We take the call, set up the job, and coordinate work times between clients and contractors.",
+    "Fourth Watch Technologies LLC runs an inbound call center for home services. We take the call, set up the job, and coordinate work times between clients and contractors.",
   openGraph: {
     type: "website",
-    title: "Home Services Call Center | Fourthwatch Technologies LLC",
+    title: "Home Services Call Center | Fourth Watch Technologies LLC",
     description: "We take the call, set up the job, and coordinate work times between clients and contractors.",
   },
   alternates: { canonical: `${process.env.NEXT_PUBLIC_BASE_URL ?? ""}/call-center` },
@@ -44,7 +44,7 @@ export default function CallCenterPage() {
         <ul>
           <li><strong>Text us first.</strong> When you text one of our business numbers, we reply about your request.</li>
           <li>
-            <strong>Agree on a call.</strong>{" "}We ask: &ldquo;Can Fourthwatch Technologies text you at this number about
+            <strong>Agree on a call.</strong>{" "}We ask: &ldquo;Can Fourth Watch Technologies text you at this number about
             scheduling for this job? Message frequency varies, and message and data rates may apply. You can reply STOP
             at any time to opt out, or HELP for help. Our terms and privacy policy are at fourthwatchtech.com.&rdquo; We
             only text you if you say yes.
