@@ -1,7 +1,7 @@
 // Company details shown across the site. These must match the Telnyx 10DLC brand registration.
 export const COMPANY = {
   legalName: "Fourthwatch Technologies LLC",
-  street: "10313 American Paintway",
+  street: "10313 American Paint Way",
   cityStateZip: "Manor, TX 78653",
   phoneDisplay: "(512) 859-9151",
   phoneHref: "+15128599151",
