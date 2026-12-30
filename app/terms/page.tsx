@@ -21,8 +21,8 @@ export default function TermsPage() {
     >
       <Section title="Text messaging terms" id="sms">
         <ul>
-          <li><strong>Program name:</strong> Fourth Watch Technologies Job Scheduling Texts.</li>
-          <li><strong>What you get:</strong> texts about appointment times, confirmations, arrival updates, schedule changes, and replies to your questions about a job. We do not send marketing texts.</li>
+          <li><strong>Program name:</strong> Fourth Watch Technologies Job Updates.</li>
+          <li><strong>What you get:</strong> texts about appointment times, confirmations, arrival updates, schedule changes, and replies to your questions about a job. Clients may also get invoices, secure payment links, and payment confirmations. We do not send marketing texts.</li>
           <li><strong>How to opt in:</strong> text one of our business numbers first, or say yes when we ask on a call. Texting is optional and is not required to get service.</li>
           <li><strong>Frequency:</strong> message frequency varies by job.</li>
           <li><strong>Cost:</strong> message and data rates may apply.</li>
@@ -36,7 +36,8 @@ export default function TermsPage() {
       <Section title="Home services call center">
         <p>
           We take calls, set up jobs, and coordinate times between clients and independent contractors. Appointment times
-          are estimates and can change. Please give us accurate contact, address, and job information.
+          are estimates and can change. Clients pay us for their job, and payments are processed by Stripe. We will never
+          ask you to text us a card number. Please give us accurate contact, address, and job information.
         </p>
       </Section>
 

@@ -43,7 +43,7 @@ export default function PrivacyPage() {
 
       <Section title="How we use it">
         <p>
-          We use this information to answer calls, set up jobs, coordinate times between clients and contractors, run the
+          We use this information to answer calls, set up jobs, coordinate times between clients and contractors, send invoices and payment links, run the
           keyword tool, process payments, measure our advertising, and meet legal obligations.
         </p>
       </Section>
