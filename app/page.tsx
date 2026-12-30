@@ -1,5 +1,6 @@
 "use client";
 
+import { SiteFooter } from "@/components/SiteFooter";
 import { useState, useEffect, useCallback } from "react";
 import Dashboard from "@/components/Dashboard";
 import SearchInput from "@/components/SearchInput";
@@ -402,6 +403,12 @@ async function handleSignOut() {
         <div className="flex items-center gap-3">
           {/* Nav links — always visible */}
           <a
+            href="/call-center"
+            className="hidden sm:inline text-[12px] font-medium text-[var(--color-muted)] hover:text-[var(--color-fg)] transition-colors px-1"
+          >
+            Call Center
+          </a>
+          <a
             href="/blog"
             className="text-[12px] font-medium text-[var(--color-muted)] hover:text-[var(--color-fg)] transition-colors px-1"
           >
@@ -658,19 +665,7 @@ async function handleSignOut() {
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-[var(--color-border)] px-6 py-4">
-        <div className="flex items-center justify-center gap-4 text-[12px] text-[var(--color-muted)]">
-          <span>Rank Number 1</span>
-          <span>·</span>
-          <a href="/blog" className="hover:text-[var(--color-fg)] transition-colors">
-            Blog
-          </a>
-          <span>·</span>
-          <a href="/about" className="hover:text-[var(--color-fg)] transition-colors">
-            About
-          </a>
-        </div>
-      </footer>
+      <SiteFooter />
 
       {/* Paywall modal */}
       {showPaywall && (

@@ -1,3 +1,4 @@
+import { SiteFooter } from "@/components/SiteFooter";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -267,14 +268,7 @@ export default async function BlogPost({ params }: Props) {
         )}
       </main>
 
-      <footer className="border-t border-[var(--color-border)] px-6 py-4 mt-8">
-        <p className="text-center text-[12px] text-[var(--color-muted)]">
-          Rank Number 1 ·{" "}
-          <Link href="/blog" className="hover:text-[var(--color-fg)] transition-colors">
-            Blog
-          </Link>
-        </p>
-      </footer>
+      <SiteFooter />
     </div>
   );
 }

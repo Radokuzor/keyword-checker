@@ -1,3 +1,4 @@
+import { SiteFooter } from "@/components/SiteFooter";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -202,21 +203,7 @@ export default function AboutPage() {
         </div>
       </main>
 
-      <footer className="border-t border-[var(--color-border)] px-6 py-4 mt-8">
-        <div className="flex items-center justify-center gap-4 text-[12px] text-[var(--color-muted)]">
-          <Link href="/" className="hover:text-[var(--color-fg)] transition-colors">
-            Rank Number 1
-          </Link>
-          <span>·</span>
-          <Link href="/blog" className="hover:text-[var(--color-fg)] transition-colors">
-            Blog
-          </Link>
-          <span>·</span>
-          <Link href="/about" className="hover:text-[var(--color-fg)] transition-colors">
-            About
-          </Link>
-        </div>
-      </footer>
+      <SiteFooter />
     </div>
   );
 }
